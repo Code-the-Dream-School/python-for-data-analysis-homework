@@ -21,7 +21,7 @@ Set this up once, in Week 1.
    pip install -r requirements.txt
    ```
 
-The packages in `requirements.txt` (Pandas, Plotly, Streamlit, Selenium, WebDriver Manager) cover every local week, so you only install once.
+The packages in `requirements.txt` (Pandas, Plotly, Streamlit, Selenium, WebDriver Manager, and pytest) cover every local week, so you only install once.
 
 ## Working on an assignment
 
@@ -41,8 +41,8 @@ Then open a pull request on GitHub and submit its link. Commit in small steps as
 
 | Folder | Week | What it holds |
 |---|---|---|
-| `assignment1/` | 1 | `assignment1.py` — regex, file paths, and parsing |
-| `assignment6/` | 6 | your Selenium scraping mini-project (scraper, cleaned data, README) |
+| `assignment1/` | 1 | `assignment1.py` — regex, file paths, parsing, and reusable functions |
+| `assignment6/` | 6 | your Selenium scraping mini-project, organized into `scrape.py`, `clean.py`, and `main.py`, plus your cleaned data and a README |
 | `assignment9/` | 9 | `streamlit_app.py` and `chart.py` — a Plotly chart and a Streamlit dashboard |
 
-Each folder contains a starter file with the tasks outlined in comments. See the assignment page for each week for full instructions.
+Each folder contains starter files with the tasks outlined in comments. See the assignment page for each week for full instructions.
